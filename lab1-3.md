@@ -1,4 +1,5 @@
 Лабораторная работа №1
+
 Предложение: повар готовит макароны с сыром.
 
 ![](https://github.com/bagofpockets/Design-IS/blob/main/Lab1/model.png)
