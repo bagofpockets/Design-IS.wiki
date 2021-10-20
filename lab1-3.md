@@ -44,4 +44,4 @@
 
 **Диаграмма прецедентов**
 
-![](https://github.com/bagofpockets/Design-IS/blob/main/Lab2/usercase.png)
+![](https://github.com/bagofpockets/Design-IS/blob/main/Lab2/usecase.png)
